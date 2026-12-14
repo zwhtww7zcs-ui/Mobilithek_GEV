@@ -1,0 +1,330 @@
+{
+  "payload": {
+    "modelBaseVersionG": "3",
+    "profileNameG": "AFIR Energy Infrastructure",
+    "profileVersionG": "01-00-00",
+    "aegiEnergyInfrastructureTablePublication": {
+      "lang": "de",
+      "publicationTime": "2026-12-14T00:08:00+01:00",
+      "publicationCreator": {
+        "country": "DE",
+        "nationalIdentifier": "2cfb647c-0f9f-4025-84e4-9042121c6f6f"
+      },
+      "headerInformation": {
+        "confidentiality": {
+          "value": "noRestriction"
+        },
+        "informationStatus": {
+          "value": "real"
+        }
+      },
+      "energyInfrastructureTable": [
+        {
+          "idG": "2474A514-0E5D-48F9-A908-F185DD4177A2",
+          "versionG": "1",
+          "tableName": "Ladepunkt Elsfleth",
+          "energyInfrastructureSite": [
+            {
+              "idG": "21F02723-CF84-4380-84D4-050917836C7C",
+              "versionG": "1",
+              "lastUpdated": "2026-12-14T00:08:00+01:00",
+              "operatingHours": {
+                "afacOperatingHoursSpecification": {
+                  "idG": "1F38EC47-5BB7-47EE-B8E2-2680FA639FF1",
+                  "versionG": "1",
+                  "operatingAllYear": true,
+                  "overallPeriod": {
+                    "overallStartTime": "2026-01-01T00:00:00+01:00",
+                    "validPeriod": [
+                      {
+                        "recurringTimePeriodOfDay": [
+                          {
+                            "startTimeOfPeriod": "10:00:00+01:00",
+                            "endTimeOfPeriod": "16:00:00+01:00"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              },
+              "locationReference": {
+                "locAreaLocation": {
+                  "coordinatesForDisplay": {
+                    "latitude": 53.18652,
+                    "longitude": 8.34264
+                  },
+                  "locLocationExtensionG": {
+                    "FacilityLocation": {
+                      "address": {
+                        "postcode": "26931",
+                        "city": {
+                          "values": [
+                            {
+                              "lang": "de",
+                              "value": "Elsfleth"
+                            }
+                          ]
+                        },
+                        "countryCode": "DE",
+                        "addressLine": [
+                          {
+                            "order": 0,
+                            "type": {
+                              "value": "street"
+                            },
+                            "text": {
+                              "values": [
+                                {
+                                  "lang": "de",
+                                  "value": "Gellener Str."
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "order": 1,
+                            "type": {
+                              "value": "houseNumber"
+                            },
+                            "text": {
+                              "values": [
+                                {
+                                  "lang": "de",
+                                  "value": "11"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              },
+              "operator": {
+                "afacAnOrganisation": {
+                  "name": {
+                    "values": [
+                      {
+                        "lang": "de",
+                        "value": "Gero Vögel"
+                      }
+                    ]
+                  },
+                  "legalName": {
+                    "values": [
+                      {
+                        "lang": "de",
+                        "value": "Gero Vögel"
+                      }
+                    ]
+                  },
+                  "externalIdentifier": [
+                    {
+                      "identifier": "DE*GEV",
+                      "typeOfIdentifier": {
+                        "value": "extendedG",
+                        "extendedValueG": "operatorId"
+                      }
+                    }
+                  ]
+                }
+              },
+              "typeOfSite": {
+                "value": "openSpace"
+              },
+              "exclusiveUsers": [
+                {
+                  "value": "allUsers"
+                }
+              ],
+              "energyInfrastructureStation": [
+                {
+                  "idG": "68722A13-ECD6-4A51-8D6D-01A933F2D3DF",
+                  "versionG": "1",
+                  "lastUpdated": "2026-12-14T00:08:00+01:00",
+                  "locationReference": {
+                    "locPointLocation": {
+                      "coordinatesForDisplay": {
+                        "latitude": 53.18652,
+                        "longitude": 8.34264
+                      },
+                      "locLocationExtensionG": {
+                        "FacilityLocation": {
+                          "timeZone": "+01:00",
+                          "address": {
+                            "postcode": "26931",
+                            "city": {
+                              "values": [
+                                {
+                                  "lang": "de",
+                                  "value": "Elsfleth"
+                                }
+                              ]
+                            },
+                            "countryCode": "DE",
+                            "addressLine": [
+                              {
+                                "order": 0,
+                                "type": {
+                                  "value": "street"
+                                },
+                                "text": {
+                                  "values": [
+                                    {
+                                      "lang": "de",
+                                      "value": "Gellener Str."
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "order": 1,
+                                "type": {
+                                  "value": "houseNumber"
+                                },
+                                "text": {
+                                  "values": [
+                                    {
+                                      "lang": "de",
+                                      "value": "11"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "pointByCoordinates": {
+                        "pointCoordinates": {
+                          "latitude": 53.18652,
+                          "longitude": 8.34264
+                        }
+                      }
+                    }
+                  },
+                  "operator": {
+                    "afacAnOrganisation": {
+                      "name": {
+                        "values": [
+                          {
+                            "lang": "de",
+                            "value": "Gero Vögel"
+                          }
+                        ]
+                      },
+                      "legalName": {
+                        "values": [
+                          {
+                            "lang": "de",
+                            "value": "Gero Vögel"
+                          }
+                        ]
+                      },
+                      "externalIdentifier": [
+                        {
+                          "identifier": "DE*GEV",
+                          "typeOfIdentifier": {
+                            "value": "extendedG",
+                            "extendedValueG": "operatorId"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "totalMaximumPower": 11000,
+                  "authenticationAndIdentificationMethods": [
+                    {
+                      "value": "noAuthentication"
+                    }
+                  ],
+                  "numberOfRefillPoints": 1,
+                  "userInterfaceLanguage": [
+                    "de"
+                  ],
+                  "serviceType": [
+                    {
+                      "serviceType": {
+                        "value": "unattended"
+                      }
+                    }
+                  ],
+                  "refillPoint": [
+                    {
+                      "aegiElectricChargingPoint": {
+                        "idG": "73ABE928-707D-4A99-8043-4293EE685504",
+                        "versionG": "1",
+                        "lastUpdated": "2026-12-14T00:08:00+01:00",
+                        "externalIdentifier": [
+                          {
+                            "identifier": "DE*GEV*E00001*01",
+                            "typeOfIdentifier": {
+                              "value": "extendedG",
+                              "extendedValueG": "evseId"
+                            }
+                          }
+                        ],
+                        "deliveryUnit": {
+                          "value": "kWh"
+                        },
+                        "currentType": {
+                          "value": "ac"
+                        },
+                        "usageType": [
+                          {
+                            "value": "electricVehicle"
+                          }
+                        ],
+                        "numberOfConnectors": 1,
+                        "availableVoltage": [
+                          400
+                        ],
+                        "availableChargingPower": [
+                          11000
+                        ],
+                        "connector": [
+                          {
+                            "connectorType": {
+                              "value": "iec62196T2"
+                            },
+                            "maxPowerAtSocket": 11000
+                          }
+                        ],
+                        "electricEnergy": [
+                          {
+                            "energyRate": [
+                              {
+                                "idG": "74034E3E-9D2F-4410-BE6F-CAA3176D69B4",
+                                "ratePolicy": {
+                                  "value": "adHoc"
+                                },
+                                "lastUpdated": "2026-12-14T00:08:00+01:00",
+                                "applicableCurrency": [
+                                  "EUR"
+                                ],
+                                "energyPrice": [
+                                  {
+                                    "priceType": {
+                                      "value": "pricePerKWh"
+                                    },
+                                    "value": 0.0
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
